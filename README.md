@@ -4,7 +4,7 @@ Welcome to my professional portfolio.
 
 I am a Technical Project and Program Management professional with experience in technology delivery, infrastructure projects, Agile practices, stakeholder management and digital transformation.
 
-## Areas of Expertise**
+## Areas of Expertise
 
 - Technical Program & Project Management
 - Agile & Scrum Delivery
