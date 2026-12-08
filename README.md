@@ -19,10 +19,11 @@ I am a Technical Project and Program Management professional with experience in 
 - Education and technical skills
 - Contact information
 
-## Technologies
-- HTML5
-- CSS3
-- JavaScript
+## Tools
+- Jira
+- Microsoft Azure DevOps
+- SmartSheets
+  
 
 ## Live Portfolio
 [Visit My Portfolio](https://saif-ur-rahman101.github.io/saif-ur-rahman-portfolio/)
